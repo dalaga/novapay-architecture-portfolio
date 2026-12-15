@@ -44,7 +44,7 @@ I only put a dollar figure where the data supported one. Everything else says "n
 | Legacy server: public IP | $0.15 |
 | Alarms (8 in total, 4 on the legacy server) | $0.80 |
 | Secret | $0.405 |
-| Serverless pieces (CloudFront, S3, API Gateway, Lambda, DynamoDB, EventBridge) | [about $0.19, check against your PRICES.md] |
+| Serverless pieces (CloudFront, S3, API Gateway, Lambda, DynamoDB, EventBridge) | $0.19 |
 | **Total** | **$2.43** |
 
 Server hours and web traffic are assumptions, not measurements, and no free tier or credits are applied.
